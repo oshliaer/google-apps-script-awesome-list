@@ -241,6 +241,7 @@ A curated list of Google Apps Script resources. Want to add or fix something? Re
 * [sajacy/google-sheets-what-if-analysis](https://github.com/sajacy/google-sheets-what-if-analysis) Replicates the Excel "What-If Analysis" feature, Data Tables
 * [zmandel/timeline-jira-google-sheets](https://github.com/zmandel/timeline-jira-google-sheets) Create Jira timelines for multiple projects in Google Sheets
 * [Gmail to Drive By Labels](https://github.com/combsmith/google-app-scripts/tree/main/src/gmail-to-drive-by-labels) Turns a Gmail label into one running Google Doc of cleaned thread text (quoted replies and footers stripped, one entry per thread) plus a Drive folder of attachments de-duplicated by content hash
+* [repeatless-sheets/sheets-reorder-list](https://github.com/repeatless-sheets/sheets-reorder-list) Builds a supplier-grouped reorder list with order quantities and subtotals from a simple stock sheet in Google Sheets
 
 [goto top ⇑](#google-apps-script-list)
 
