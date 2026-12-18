@@ -134,6 +134,7 @@ A curated list of Google Apps Script resources. Want to add or fix something? Re
 * [WildH0g/apps-script-engine-template](https://github.com/WildH0g/apps-script-engine-template) A robust, highly configurable template for Google Apps Script projects with essential development tools out of the box
 * [rupampoddar/apps-script-template](https://github.com/rupampoddar/apps-script-template) Starter template for Google Apps Script using Vite with support for React, Vue, Svelte and other frontend frameworks
 * [MaksymStoianov/appsscript-boot](https://github.com/MaksymStoianov/appsscript-boot) A framework for Google Apps Script that simplifies API creation, route management, and maintains a clean project architecture.
+* [luthpg/gasbombe](https://github.com/luthpg/gasbombe) Zero-dependency CLI generator for Google Apps Script (TypeScript, React, Vue, webhook bots, and automations) with Rolldown, Vite, Biome, Vitest, build-in `@ciderjs` tooling, and AI coding agent rules
 
 ### Shims and polyfills
 
