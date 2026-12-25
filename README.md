@@ -241,6 +241,7 @@ A curated list of Google Apps Script resources. Want to add or fix something? Re
 * [sajacy/google-sheets-what-if-analysis](https://github.com/sajacy/google-sheets-what-if-analysis) Replicates the Excel "What-If Analysis" feature, Data Tables
 * [zmandel/timeline-jira-google-sheets](https://github.com/zmandel/timeline-jira-google-sheets) Create Jira timelines for multiple projects in Google Sheets
 * [Gmail to Drive By Labels](https://github.com/combsmith/google-app-scripts/tree/main/src/gmail-to-drive-by-labels) Turns a Gmail label into one running Google Doc of cleaned thread text (quoted replies and footers stripped, one entry per thread) plus a Drive folder of attachments de-duplicated by content hash
+* [google-docs-verify-citations](https://github.com/lewis-hue/google-docs-verify-citations) Google Docs Apps Script sidebar add-on that scans drafts and footnotes for DOIs and verifies them live against Crossref and OpenAlex to catch broken or retracted citations
 
 [goto top ⇑](#google-apps-script-list)
 
