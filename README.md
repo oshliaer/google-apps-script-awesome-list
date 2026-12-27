@@ -241,6 +241,7 @@ A curated list of Google Apps Script resources. Want to add or fix something? Re
 * [sajacy/google-sheets-what-if-analysis](https://github.com/sajacy/google-sheets-what-if-analysis) Replicates the Excel "What-If Analysis" feature, Data Tables
 * [zmandel/timeline-jira-google-sheets](https://github.com/zmandel/timeline-jira-google-sheets) Create Jira timelines for multiple projects in Google Sheets
 * [Gmail to Drive By Labels](https://github.com/combsmith/google-app-scripts/tree/main/src/gmail-to-drive-by-labels) Turns a Gmail label into one running Google Doc of cleaned thread text (quoted replies and footers stripped, one entry per thread) plus a Drive folder of attachments de-duplicated by content hash
+* [Sheets Duplicate Checker Starter](https://github.com/kobatolab-lab/sheets-duplicate-checker-starter) Google Apps Script that highlights rows with duplicate values in one Google Sheets column (case-insensitive, whitespace-trimmed) without add-ons
 
 [goto top ⇑](#google-apps-script-list)
 
